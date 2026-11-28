@@ -13,4 +13,7 @@ public class Problem {
     public String getName() { return name; }
     public Integer getRating() { return rating; }
     public List<String> getTags() { return tags; }
+    public String getUrl() {
+        return "https://codeforces.com/problemset/problem/" + contestId + "/" + index;
+    }
 }
