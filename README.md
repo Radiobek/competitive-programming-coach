@@ -26,9 +26,8 @@ External Tools:
 - Local Storage: JSON files.
 ## Setup
 1. Go to the Releases page.
-2. Download the installer for your operating system.
+2. Download the installer for your operating system. (Built on macOS (Apple Silicon). Windows and Intel Macs would need a rebuild on that platform.)
 3. Run the installer and launch the application.
-4. No additional dependencies or configuration are required.
 ## Usage
 1. Launch the application.
 2. Enter your Codeforces handle.
