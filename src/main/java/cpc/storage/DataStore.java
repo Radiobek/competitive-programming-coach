@@ -12,7 +12,7 @@ import java.nio.file.Path;
 import java.util.List;
 
 public class DataStore {
-    private static final Path DIR = Path.of("data");
+    private static final Path DIR = Path.of(System.getProperty("user.home"), ".cpc", "data");
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
 
     public static void saveSubmissions(String handle, List<Submission> submissions) throws IOException {
